@@ -9,7 +9,7 @@
     {
         "id": 2,
         "nome": "Espanha",
-        "campeao": 1,
+        "campeao": 2,
         "descricao": "Conhecida pelo futebol de posse de bola e pela formação constante de grandes talentos.",
         "imagem": null
     },
@@ -45,7 +45,6 @@
         "campeao": 2,
         "descricao": "Vice-campeã da Copa de 2022. Vem em 2026 como uma das promissoras ao título.",
         "imagem": "/img/franca.tiff"
-    },
-    {
     }
+
 ]
